@@ -204,7 +204,7 @@ The start angles θ₀ and ψ₀ are **free choices**. They don't change the fun
 
 Each precision point gives one row of Freudenstein's equation:
 
-$$
+```math
 \begin{bmatrix}
 \cos\psi_1 & -\cos\theta_1 & 1 \\
 \cos\psi_2 & -\cos\theta_2 & 1 \\
@@ -213,11 +213,11 @@ $$
 \begin{bmatrix} K_1 \\ K_2 \\ K_3 \end{bmatrix}
 =
 \begin{bmatrix} \cos(\theta_1 - \psi_1) \\ \cos(\theta_2 - \psi_2) \\ \cos(\theta_3 - \psi_3) \end{bmatrix}
-$$
+```
 
 With the stage 1 numbers:
 
-$$
+```math
 \begin{bmatrix}
 0.13942 & -0.20808 & 1 \\
 0.46175 & -0.42262 & 1 \\
@@ -226,9 +226,9 @@ $$
 \begin{bmatrix} K_1 \\ K_2 \\ K_3 \end{bmatrix}
 =
 \begin{bmatrix} 0.99757 \\ 0.99905 \\ 0.98770 \end{bmatrix}
-\;\;\Rightarrow\;\;
-K_1 = 0.62156,\;\; K_2 = 0.92693,\;\; K_3 = 1.10378
-$$
+\quad\Rightarrow\quad
+K_1 = 0.62156, \quad K_2 = 0.92693, \quad K_3 = 1.10378
+```
 
 > The determinant of this matrix is small (about −0.0044) because neighbouring precision points give similar rows. Rounding the entries to 3 decimal places shifts the link lengths by several millimetres, so the solve needs at least 5 significant figures.
 
